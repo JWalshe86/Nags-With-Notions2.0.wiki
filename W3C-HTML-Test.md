@@ -10,6 +10,7 @@ Repeated process with events page
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/507c2b75-e8aa-41a2-bf0c-236fa5e6a200)
 * No errors for login page
 * No errors on 'your bookings/view' page
+* No errors 'add_event' page
 
 
 

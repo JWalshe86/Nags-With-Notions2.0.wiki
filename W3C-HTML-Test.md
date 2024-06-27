@@ -9,7 +9,7 @@ Repeated process with events page
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/23d1dbd3-433e-4202-97cb-e3169587495b)
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/507c2b75-e8aa-41a2-bf0c-236fa5e6a200)
 * No errors for login page
-* On registration page there were errors but they were related to django's authorisation, which I failed to reach
+* On registration page there were errors but they were related to django's authorisation
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/2df7b6bf-5cc9-443d-ab3e-0c152cfece76)
 * No errors on 'your bookings/view' page
 

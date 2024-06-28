@@ -33,6 +33,8 @@ Outcome: As expected the add event option is present
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/fb3e7741-6085-49e6-870c-8e6ece84c27a)
 
 
+Event Successfully Added
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/234ff00f-1d51-46c2-bf36-b6de9f5780f4)
 
 
 

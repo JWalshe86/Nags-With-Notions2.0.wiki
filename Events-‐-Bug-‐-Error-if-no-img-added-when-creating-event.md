@@ -21,3 +21,36 @@ This [code](https://github.com/JWalshe86/McPlantsNavan/blob/main/plants/template
             </div>            
         </div>
 ```
+
+Same error
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/3226b203-ffe8-4105-b927-c9a2d903e57e)
+
+May need this [code](https://github.com/JWalshe86/McPlantsNavan/blob/main/plants/templates/plants/event_detail.html) in event_detail.html
+```
+<div class="container bg-white">
+	<div class="row">
+		<div class="col-12 col-md-6 col-lg-4 offset-lg-2">
+			<div class="image-container my-5">
+				<h1> {{ event.name }} </h1>
+				<p> {{ event.start_date }}
+				{% if event.image %}
+				<a href="{{ plant.image.url }}" target="_blank">
+					<img
+						class="card-img-top img-fluid"
+						src="{{ event.image.url }}"
+						alt="{{ event.name }}"
+					/>
+				</a>
+				{% else %}
+				<a href="">
+					<img
+						class="card-img-top img-fluid"
+						src="{{ MEDIA_URL }}noimage.png"
+						alt="{{ event.name }}"
+					/>
+				</a>
+				{% endif %}
+		        <p>{{ event.description }}</p>
+			</div>
+		</div>
+```

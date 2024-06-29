@@ -59,3 +59,6 @@ The issue appears to have been using 'event.image.url' instead of 'event.image_u
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/04df4b95-8700-464b-a950-4abf8b83f7e9)
 Need a 'no-img' image.
 
+Noimage not being found due to id of event on url
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/324554ec-b9b4-4cd8-acf3-554f5f5d1f91)
+

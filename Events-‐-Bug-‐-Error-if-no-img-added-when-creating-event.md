@@ -54,3 +54,8 @@ May need this [code](https://github.com/JWalshe86/McPlantsNavan/blob/main/plants
 			</div>
 		</div>
 ```
+The issue appears to have been using 'event.image.url' instead of 'event.image_url' as it's defined in models.py. Changing this appears to have resolved this error. 
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/394e0c9d-a615-42e2-a540-5b30b7559939)
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/04df4b95-8700-464b-a950-4abf8b83f7e9)
+Need a 'no-img' image.
+

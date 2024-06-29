@@ -62,3 +62,5 @@ Need a 'no-img' image.
 Noimage not being found due to id of event on url
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/324554ec-b9b4-4cd8-acf3-554f5f5d1f91)
 
+Added a noimg found to the media dir & changed src='media/noimage.png' in the event_details.html if no image block
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/f833f5bf-fcfc-4217-a84b-99a063e4f472)

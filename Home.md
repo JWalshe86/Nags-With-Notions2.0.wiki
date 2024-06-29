@@ -1,1 +1,1 @@
-Welcome to the Nags-With-Notions2.0 wiki!
+[Authorisation booking tests](https://github.com/JWalshe86/Nags-With-Notions2.0/wiki/Authorisation-booking-tests)

@@ -104,3 +104,49 @@ Chose 'Application running outside AWS' when generating an access key for the us
 
 * Created a secret access key & downloaded the .csv file
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/44a6439d-9170-4a3d-9c12-1e70b30eb6db)
+
+## Connecting Django to S3
+
+* Add 2 packages:
+`pip install boto3`
+`pip install django-storages`
+
+* Add storages to installed apps 
+Added these settings to settings.py
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/39192874-ddfc-4162-9b6f-84820172d8b6)
+* Then went to heroku and inserted the real values into the projects config variables
+* Also set a key called 'use_aws' so the settings file knows it's in the correct environment to use the aws settings
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/0727158f-1b62-4b94-ab56-6db1b5fc1ea0)
+* Removed the disable collect static variable
+Need to tell django where to get the static files for production with 
+`AW3_S3_CUSTOM_DOMAIN = f'{AWS_STORAGE_BUCKET_NAME}.s3.amazonaws.com'`
+
+**KEY TO THIS ISSUE**
+In order to tell django to store files in the S3 bucket when using heroku a custom_storages.py file is created. 
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/b607ed54-2d43-4f7d-a1f3-a0a25c8833e8)
+
+* Add settings so when in heroku, images are sought & stored in S3 instead of the localhost settings.
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/70d5d96a-20de-42ae-90ea-474b6ab08cbf)
+
+Got this error
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/3c113b9c-6e54-407e-9f9e-54a26c69973f)
+Then this error
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/6ef740db-45ed-44b5-a974-bc45bce12615)
+
+
+Everyone has list and READ access
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/f52ebdff-cead-46ec-87f1-ee1f8f186adc)
+
+From [stackoverflow_answer](https://stackoverflow.com/questions/59615713/trouble-downloading-s3-bucket-objects-through-boto3-error-403-headobject-forbi)
+"Typically when you see a 403 on HeadObject despite having the s3:GetObject permission, it's because the s3:ListObjects permission wasn't provided for the bucket AND your key doesn't exist. It's a security measure to prevent exposing information about what objects are or aren't in your bucket. When you have both the s3:GetObject permission for the objects in a bucket, and the s3:ListObjects permission for the bucket itself, the response for a non-existent key is a 404 "no such key" response. If you only have s3:GetObject permission and request a non-existent object, the response is a 403 "access denied"."
+
+
+
+
+
+
+
+
+
+
+

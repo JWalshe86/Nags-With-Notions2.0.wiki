@@ -140,6 +140,7 @@ Everyone has list and READ access
 From [stackoverflow_answer](https://stackoverflow.com/questions/59615713/trouble-downloading-s3-bucket-objects-through-boto3-error-403-headobject-forbi)
 "Typically when you see a 403 on HeadObject despite having the s3:GetObject permission, it's because the s3:ListObjects permission wasn't provided for the bucket AND your key doesn't exist. It's a security measure to prevent exposing information about what objects are or aren't in your bucket. When you have both the s3:GetObject permission for the objects in a bucket, and the s3:ListObjects permission for the bucket itself, the response for a non-existent key is a 404 "no such key" response. If you only have s3:GetObject permission and request a non-existent object, the response is a 403 "access denied"."
 
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/49c2f0e0-52ac-45f6-bd6b-78876cc952e5)
 
 
 

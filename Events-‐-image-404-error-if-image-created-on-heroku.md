@@ -143,6 +143,11 @@ From [stackoverflow_answer](https://stackoverflow.com/questions/59615713/trouble
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/49c2f0e0-52ac-45f6-bd6b-78876cc952e5)
 
 
+I had a typo in my heroku config vars. Now I get this error:
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/d3219319-416f-4995-8eac-28624c8787ee)
+
+Deployment was successful but now getting bad request 400: 
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/97bc420f-b3d8-4670-b934-696593481211)
 
 
 

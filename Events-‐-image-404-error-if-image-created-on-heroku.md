@@ -99,4 +99,8 @@ Attached NWN policy to NWN user group
 🎉 User created
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/ab597211-d572-41a7-ab3c-d230b381c447)
 
+Chose 'Application running outside AWS' when generating an access key for the user
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/b10ec458-1ee4-4771-8f3a-48a7f772d7e3)
 
+* Created a secret access key & downloaded the .csv file
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/44a6439d-9170-4a3d-9c12-1e70b30eb6db)

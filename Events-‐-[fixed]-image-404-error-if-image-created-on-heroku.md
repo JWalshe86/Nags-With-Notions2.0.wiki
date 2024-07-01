@@ -149,8 +149,27 @@ I had a typo in my heroku config vars. Now I get this error:
 Deployment was successful but now getting bad request 400: 
 ![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/97bc420f-b3d8-4670-b934-696593481211)
 
+Set debug to true and got the following:
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/735237cf-2eba-4f1b-937c-73ca3ebf709d)
 
+Following this [stackoverflow_answer](https://stackoverflow.com/questions/43529912/suspicious-operation-attempted-access-to-denied-while-loading-static-files) removing the leading slash fixed this error. 
 
+Site rendering on heroku now:
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/130763f0-9228-462f-a89c-2ab0b9a02b9d)
+
+Image not add when adding event on heroku
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/88b3bf8f-fe80-4090-ab0a-ef1bddf24bc9)
+
+get 'site unsafe' when click on image
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/c4fb0247-c309-4bac-862d-f6587f6baf1d)
+
+Image now renders
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/48b2119e-8a74-44c8-b9e1-aecb14bc52dc)
+
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/fcf839bf-5b33-4953-9dab-837f699e8bdb)
+
+No longer getting 'site unsafe' after saying 'allow' to the amazon site the first time. Images uploading correctly on heroku now when adding events
+![image](https://github.com/JWalshe86/Nags-With-Notions2.0/assets/139468339/31858fc3-4e1e-40b9-a431-8c44bc15772b)
 
 
 
